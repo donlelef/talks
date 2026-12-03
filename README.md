@@ -1,6 +1,6 @@
 # Talks
 
-A collection of conference talks, seminars, and workshops I've given, with slides and supporting material. See my [GitHub profile](https://github.com/donlelef) for more about me.
+A collection of conference talks, seminars, workshops and classes I've given, with slides and supporting material. See my [GitHub profile](https://github.com/donlelef) for more about me.
 
 - GitHub: https://github.com/donlelef
 - LinkedIn: https://www.linkedin.com/in/emanuelefabbiani/
@@ -50,6 +50,14 @@ A collection of conference talks, seminars, and workshops I've given, with slide
 | [Towards an AI-Native Organization](talks/Towards%20an%20AI-Native%20Organization/) | Salone dei Pagamenti, Milano, Italy, 2026 | [✓](talks/Towards%20an%20AI-Native%20Organization/Towards%20an%20AI-Native%20Organization.pdf) | — | — |
 | [Vibe Coding - The good, the bad, the ugly](talks/Vibe%20Coding%20-%20The%20good%2C%20the%20bad%2C%20the%20ugly/) | WeMakeFuture, Bologna, Italy, 2025 *(+1 more)* | [✓](talks/Vibe%20Coding%20-%20The%20good%2C%20the%20bad%2C%20the%20ugly/Vibe%20Coding%20-%20The%20good%2C%20the%20bad%2C%20the%20ugly.pdf) | — | — |
 | [Your Degree is Worthless](talks/Your%20Degree%20is%20Worthless/) | Catholic University of Milan - invited lecture, Milan, Italy, 2025 | [✓](talks/Your%20Degree%20is%20Worthless/Your%20Degree%20is%20Worthless.pdf) | — | — |
+
+## Classes
+
+Courses and in-company classes, with their slides and the course material attendees work from.
+
+| Class | Where | Slides | Material |
+|---|---|---|---|
+| [AI Agents at Work](classes/AI%20Agents%20at%20Work/) | Refine & NetMediaClick — in-company class, Milan, Italy, 2026 | [✓](classes/AI%20Agents%20at%20Work/AI%20Agents%20at%20Work.pdf) | [✓](classes/AI%20Agents%20at%20Work/materials/) |
 
 ## Academic Work
 

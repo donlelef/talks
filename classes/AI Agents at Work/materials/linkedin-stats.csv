@@ -1,0 +1,61 @@
+date,time,format,topic,text,impressions,reactions,comments,reposts,clicks
+2026-01-11,09:00,carousel,AI agents,Skills are the new onboarding docs,1687,70,11,5,26
+2026-01-14,09:45,text,AI agents,An agent is an LLM that uses tools in a loop. Here is what that means in practice,5228,119,19,9,44
+2026-01-20,08:30,text,Research,This chart explains why models got better at code first,5100,125,20,10,46
+2026-01-24,17:00,text,Events,Three takeaways from the conference,1825,57,9,4,21
+2026-01-27,13:15,text,Research,What the latest benchmark does and does not tell us,4531,74,12,6,27
+2026-01-30,17:30,article,Marketing,"Brand voice is a set of rules, not a vibe",862,20,3,1,7
+2026-02-03,08:15,carousel,Events,Three takeaways from the conference,5976,224,36,18,83
+2026-02-09,09:15,article,Events,Slides and notes from my talk this week,4662,150,24,12,55
+2026-02-14,09:15,text,Career,Ten years ago I wrote my first line of Python,4153,129,20,10,47
+2026-02-20,09:45,text,Career,Ten years ago I wrote my first line of Python,2186,46,7,3,17
+2026-02-25,09:00,article,Marketing,We tested five subject lines. The shortest won,2262,37,6,3,13
+2026-03-01,17:00,carousel,Career,What I look for in a first interview,7100,291,46,23,108
+2026-03-08,13:30,video,Events,"Great crowd in Milan today, thanks to everyone who came",756,19,3,1,7
+2026-03-15,12:30,article,AI agents,An agent is an LLM that uses tools in a loop. Here is what that means in practice,2471,56,9,4,20
+2026-03-22,13:30,article,Research,This chart explains why models got better at code first,1062,24,4,2,9
+2026-03-25,08:15,article,Marketing,We tested five subject lines. The shortest won,1262,21,3,1,7
+2026-03-31,17:45,text,Research,What the latest benchmark does and does not tell us,7786,241,38,19,89
+2026-04-06,09:15,image,Research,This chart explains why models got better at code first,3821,108,17,8,40
+2026-04-09,08:15,carousel,AI agents,Skills are the new onboarding docs,4579,127,20,10,47
+2026-04-13,09:45,video,Career,Ten years ago I wrote my first line of Python,1809,41,6,3,15
+2026-04-16,13:45,text,AI agents,An agent is an LLM that uses tools in a loop. Here is what that means in practice,6290,142,22,11,52
+2026-04-22,09:00,text,Marketing,What a good creative brief has that a bad one lacks,1680,45,7,3,16
+2026-04-26,18:45,image,Marketing,What a good creative brief has that a bad one lacks,1486,24,4,2,9
+2026-05-02,18:45,article,Events,"Great crowd in Milan today, thanks to everyone who came",493,15,2,1,5
+2026-05-06,08:00,text,Events,Slides and notes from my talk this week,4311,136,22,11,50
+2026-05-13,09:00,image,Career,What I look for in a first interview,3435,116,18,9,43
+2026-05-17,09:30,text,Career,Hiring: we are looking for a data engineer,2705,46,7,3,17
+2026-05-21,17:00,text,Events,Slides and notes from my talk this week,1374,34,5,2,12
+2026-05-27,08:30,article,Research,"A new paper on long-context models, in plain words",1878,39,6,3,14
+2026-05-31,18:00,text,Events,"Speaking next month on AI and teams, come say hi",3892,111,18,9,41
+2026-06-03,08:15,text,Marketing,"Brand voice is a set of rules, not a vibe",5455,117,19,9,43
+2026-06-07,12:00,image,Events,"Speaking next month on AI and teams, come say hi",1193,25,4,2,9
+2026-06-11,18:00,text,Events,"Great crowd in Milan today, thanks to everyone who came",3395,53,8,4,19
+2026-06-18,09:00,video,AI agents,We gave our agent a checklist and the error rate dropped,4987,134,21,10,49
+2026-06-22,13:15,carousel,Marketing,We tested five subject lines. The shortest won,5177,117,18,9,43
+2026-06-26,13:15,text,Career,Hiring: we are looking for a data engineer,5480,164,26,13,61
+2026-06-30,08:45,image,AI agents,We gave our agent a checklist and the error rate dropped,12673,484,78,39,179
+2026-07-05,09:30,text,Marketing,"Brand voice is a set of rules, not a vibe",1881,31,5,2,11
+2026-07-12,13:45,carousel,Career,Hiring: we are looking for a data engineer,6513,139,22,11,51
+2026-07-17,08:45,carousel,Career,What I look for in a first interview,5562,140,22,11,52
+2026-07-24,09:30,carousel,Research,What the latest benchmark does and does not tell us,5234,187,30,15,69
+2026-07-27,17:15,image,Events,Three takeaways from the conference,2969,81,13,6,30
+2026-08-02,12:15,carousel,Marketing,Five things our best-performing campaign had in common,2050,54,8,4,20
+2026-08-09,18:15,carousel,Research,"A new paper on long-context models, in plain words",3066,97,15,7,36
+2026-08-14,13:15,carousel,Research,"A new paper on long-context models, in plain words",4072,161,26,13,59
+2026-08-17,08:45,article,Marketing,Five things our best-performing campaign had in common,2063,57,9,4,21
+2026-08-23,08:45,text,Marketing,What a good creative brief has that a bad one lacks,740,22,3,1,8
+2026-08-30,08:30,article,Marketing,Five things our best-performing campaign had in common,1146,34,5,2,12
+2026-09-06,18:30,image,Research,A study on AI and productivity worth reading,2780,58,9,4,21
+2026-09-10,12:00,image,Events,"Great crowd in Milan today, thanks to everyone who came",3291,114,18,9,42
+2026-09-14,09:45,image,Marketing,Five things our best-performing campaign had in common,7150,174,28,14,64
+2026-09-17,17:45,video,Marketing,Five things our best-performing campaign had in common,7670,234,37,18,87
+2026-09-20,17:15,text,Events,Three takeaways from the conference,1485,40,6,3,15
+2026-09-24,08:15,image,Events,Three takeaways from the conference,3873,127,20,10,47
+2026-09-28,17:45,image,Research,This chart explains why models got better at code first,7576,131,21,10,48
+2026-10-04,17:45,text,Marketing,"Brand voice is a set of rules, not a vibe",1684,38,6,3,14
+2026-10-10,18:00,video,Events,"Great crowd in Milan today, thanks to everyone who came",2710,80,12,6,29
+2026-10-14,09:15,carousel,AI agents,Skills are the new onboarding docs,5240,200,32,16,74
+2026-10-19,08:00,text,Events,"Speaking next month on AI and teams, come say hi",5862,130,21,10,48
+2026-10-26,09:00,image,Career,What I look for in a first interview,9215,297,47,23,110
