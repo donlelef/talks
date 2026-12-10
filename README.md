@@ -58,7 +58,7 @@ Courses and in-company classes, with their slides and the course material attend
 | Class | Where | Slides | Material |
 |---|---|---|---|
 | [AI Agents at Work](classes/AI%20Agents%20at%20Work/) | Refine & NetMediaClick — in-company class, Milan, Italy, 2026 | [✓](classes/AI%20Agents%20at%20Work/AI%20Agents%20at%20Work.pdf) | [✓](classes/AI%20Agents%20at%20Work/materials/) |
-| [GenAI for Global Technology Leadership](classes/GenAI%20for%20Global%20Technology%20Leadership/) | CRIF, Global Technology division — in-company class, online, 2026 | [✓](classes/GenAI%20for%20Global%20Technology%20Leadership/GenAI%20for%20Global%20Technology%20Leadership.pdf) | — |
+| [GenAI for Global Technologies Leadership](classes/GenAI%20for%20Global%20Technologies%20Leadership/) | CRIF, Global Technologies division — in-company class, online, 2026 | [✓](classes/GenAI%20for%20Global%20Technologies%20Leadership/GenAI%20for%20Global%20Technologies%20Leadership.pdf) | — |
 
 ## Academic Work
 
