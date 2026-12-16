@@ -7,6 +7,7 @@ The core idea is tournament sampling: at each generation step, candidate tokens 
 ## Where it was held
 
 - Codemotion, Milan, Italy, 2026
+- Papers We Love Milano, Milan, Italy, 2026
 - ML Prague, Prague, Czech Republic, 2027
 
 ## Slides
